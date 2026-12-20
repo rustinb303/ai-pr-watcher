@@ -19,7 +19,7 @@ Explore the GitHub search queries used:
 
 | Service | Total PRs | Merged PRs | Merge Rate | Total Commits |
 | ------- | --------- | ---------- | ---------- | ------------- |
-| Copilot | 2,211,234 | 1,593,588 | 72.07% | N/A           |
-| Codex   | 10,383,123 | 9,075,845 | 87.41% | N/A           |
-| Devin   | N/A       | N/A        | N/A        | 594,533 |
-| Jules   | N/A       | N/A        | N/A        | 1,204,950 |
+| Copilot | 2,211,265 | 1,593,602 | 72.07% | N/A           |
+| Codex   | 10,388,800 | 9,081,310 | 87.41% | N/A           |
+| Devin   | N/A       | N/A        | N/A        | 595,075 |
+| Jules   | N/A       | N/A        | N/A        | 1,205,175 |
